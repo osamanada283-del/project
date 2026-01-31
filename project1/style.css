@@ -1,0 +1,364 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0px;
+    -webkit-box-sizing:border-box ;
+    -moz-box-sizing: border-box;
+}
+ul{
+    list-style: none;
+}
+html{
+    scroll-behavior: smooth;
+}
+.container{
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+body{
+    background-color:#FEFEFF ;
+}
+
+    @media (max-width:767px) {
+    header nav li a{
+        display: none;
+    }
+    .hero-section{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+    .hero-section .text{
+        flex-basis: 100%;
+    }
+
+    
+}
+
+
+@media (min-width:768px) {
+
+    .hero-section
+    {
+        width: 700;
+    }
+    
+}
+@media (min-width:768px) {
+    .container{
+        width: 750px;
+    }
+    
+}@media (min-width:992px) {
+    {
+        width: 970px;
+    }
+    
+}
+@media (min-width:1200px) {
+    .hero-section{
+        width: 1170px;
+    }
+    
+}
+header{
+    background-color: rgb(246, 240, 240);
+    padding: 40px 0;
+    
+}
+
+headaer .head { 
+    background-color:white;
+    display: flex;
+    justify-content: space-between;
+    height: 90px;
+    width: 1380px;
+    
+    position: relative;
+
+}
+header .head .logo{
+    margin-left: 10px;
+    position: absolute;
+    top: 50px;
+    left: 70px;
+}
+header .logo img{
+    width: 94px;
+    height:28px ;
+}
+header nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#FEFEFF;
+}
+header nav ul {
+    display: flex;
+    justify-content: space-between;
+    background-color: #FEFEFF;
+}
+header nav li a{
+    text-decoration: none;
+    font-size: 20px;
+    color:#1F1F1F;
+    padding: 30px;
+    margin-right: 10px;
+}
+header .head p{
+    color: #1F1F1F;
+
+}
+
+header .head button{
+    width: 158px;
+    height:60px ;
+    border: 2px solid #1F1F1F;
+    border-radius: 40px;
+    gap: 10px;
+    color: #1F1F1F;
+    background-color: white;
+    margin: 0 18px;
+}
+.hero-section{
+    background-image: url(./images/Rectangle\ 22.png);
+    background-size: cover;
+    width:1380px ;
+    height: 617px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between ;
+    position: relative;
+
+}
+.hero-section .text{
+    
+    position: relative;
+    width: 400px;
+    min-height: 300px;
+    
+
+
+    
+}
+.hero-section .text p{
+    margin: 40px 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+.hero-section .text h1{
+    margin: 40px 10px;
+    font-size: 45px;
+}
+
+
+.hero-section .text .form{
+    width: 438px;
+    height: 60px;
+    margin-top: 20px;
+    position: relative;
+
+}
+.hero-section .text .form  input{
+    width: 280px;
+    height: 60px;
+    border-radius: 40px;
+    
+}
+
+.hero-section .text .form  p{
+    width: 147px;
+    height: 60px;
+    border-radius: 40px;
+    background-color: black;
+    position: absolute;
+    right: 50px;
+    bottom: -40px;
+    color: #FEFEFF;
+    padding-left: 30px;
+    padding-top: 15px;
+
+    
+}
+.hero-section .image{
+    position: absolute;
+    right: 30px;
+    top:10px;
+}
+.hero-section .image img {
+    width:785px ;
+    height:667px ;
+}
+.section2{
+    padding: 30px 0;
+}
+.section2 .text{
+    text-align: center;
+    margin-top: 50px;
+
+}
+.section2 .container-box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    
+}
+.container-box .box{
+    flex-basis: 30%;
+    
+}
+
+.container-box .box .icon img{
+    width: 75px;
+    height: 75px;
+}
+.container-box .box .caption h3{
+    font-size: 40px;
+}
+.section3{
+    padding: 30px 0;
+
+}
+.section3 .recent-project{
+    position: relative;
+}
+.section3 .recent-project img{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    
+}
+.section3 .recent-project h1{
+    font-size: 40px;
+    font-weight: normal;
+    padding: 10px;
+
+}
+.section3 .image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1381px;
+    height: 438px;
+    gap: 5px;
+
+    
+}
+.section3 .image div{
+    flex-basis: 25%;
+    padding: 10px;
+    background-color: #FEFEFF;
+    
+    border-radius: 14px;
+    box-shadow: 2px 2px .2 .2 beige inset;
+    
+}
+.section3 .image div figure{
+    background-image: url(./images/Rectangle\ 22.png);
+    background-position: center;
+    width: 447px;
+    height: 263px;
+    position: relative;
+    
+
+}
+.section3 .image div figure img{
+    position: absolute;
+    width: 400px;
+    height: 250px;
+    left: 5px;
+    
+
+}
+.section3 .image div .text .icons{
+    display: flex;
+    border: none;
+    gap: 4px;
+}
+.section4{
+    padding: 40px 0;
+
+}
+.section4 h2{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.section4 .content{
+    width: 1245px;
+    height: 577px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: start;
+    align-self: center;
+    
+
+}
+.section4 .content .text h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+    width: 400px;
+    
+
+}
+.section4 .content .text p{
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #000;
+    line-height: 2;
+    width: 400px;
+    height: 170px;
+    margin-bottom: 20px;
+    
+
+}
+.section4 .text button{
+    width: 153px;
+    height: 60px;
+    border-radius: 40px;
+    margin-bottom: 10px;
+}
+
+.section4 .content .text .stats{
+    display: flex;
+    position: relative;
+    justify-content: start;
+}
+.section4 .content .text .num{
+    font-size: 50px;
+    font-weight: bold;
+}
+.section4 .stats .p1{
+    position: absolute;
+    top: 55px;
+
+}
+
+
+
+
+.section4  .content figure{
+    background-image: linear-gradient(to right #C1DEE8  white #FBD9B9 );
+    position: absolute;
+    right: 140px;
+    
+    
+
+    
+}
+.section4 .content figure img{
+    width: 500px;
+    height: 400px;
+
+    
+}
+
+
+
+
+
+
+
